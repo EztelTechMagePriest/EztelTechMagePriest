@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="24" viewBox="0 0 800 24" role="img" aria-label="end of transmission">
+<style>@keyframes run{from{transform:translateX(-80px)}to{transform:translateX(880px)}}.r{animation:run 6s cubic-bezier(.6,0,.4,1) infinite}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<line x1="0" y1="12" x2="800" y2="12" stroke="#a8874a" stroke-opacity=".55"/>
+<rect class="r" x="0" y="11" width="80" height="2" fill="#b3261e"/>
+<g fill="#0d0f12" stroke="#a8874a" stroke-width="1.5"><polygon points="408.0,12.0 409.8,14.0 409.2,15.8 406.7,16.4 405.7,17.7 405.6,20.3 403.8,21.2 401.6,19.8 400.0,20.0 398.0,21.8 396.2,21.2 395.6,18.7 394.3,17.7 391.7,17.6 390.8,15.8 392.2,13.6 392.0,12.0 390.2,10.0 390.8,8.2 393.3,7.6 394.3,6.3 394.4,3.7 396.2,2.8 398.4,4.2 400.0,4.0 402.0,2.2 403.8,2.8 404.4,5.3 405.7,6.3 408.3,6.4 409.2,8.2 407.8,10.4"/><circle cx="400" cy="12" r="3"/></g>
+</svg>

@@ -1,0 +1,35 @@
+name: contribution snake
+
+on:
+  schedule:
+    - cron: "41 0 * * *" # daily, 00:41 UTC
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: snake
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # push to the `output` branch
+    steps:
+      # dots: empty → highest contributions, blended from the palette (bg → Mars red)
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?color_snake=#e6dcc6&color_dots=#1e1f20,#3f1616,#681c19,#92211c,#b3261e
+            dist/snake-light.svg?color_snake=#0d0f12&color_dots=#e6dcc6,#d9af9c,#cd8172,#c05448,#b3261e
+
+      - uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+          commit_message: "chore: regenerate snake"
+          jekyll: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

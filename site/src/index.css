@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+/* Palette: #0d0f12 near-black, #e6dcc6 bone, #b3261e Mars red, #a8874a brass — plus tints of these.
+   *-ink tokens are text-safe variants (WCAG AA) of the accent colours for each theme. */
+:root {
+  color-scheme: dark;
+  --bg: #0d0f12;
+  --panel: #15181d;
+  --fg: #e6dcc6;
+  --muted: #aba491;
+  --line: #34322c;
+  --accent: #b3261e;
+  --accent-ink: #e3705f;
+  --brass: #a8874a;
+  --brass-ink: #b8995e;
+}
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #e6dcc6;
+  --panel: #ddd1b6;
+  --fg: #0d0f12;
+  --muted: #45413a;
+  --line: #c4b495;
+  --accent: #b3261e;
+  --accent-ink: #9c1f18;
+  --brass: #a8874a;
+  --brass-ink: #5f4b22;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-brass: var(--brass);
+  --color-brass-ink: var(--brass-ink);
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-serif: 'IM Fell English', 'Iowan Old Style', Georgia, serif;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-mono);
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: var(--accent); color: #e6dcc6; }
+:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 3px; border-radius: 2px; }
+
+/* faint scanlines over the hero, purely decorative */
+.scanlines {
+  background-image: repeating-linear-gradient(to bottom, transparent 0 3px, color-mix(in srgb, var(--fg) 4%, transparent) 3px 4px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}

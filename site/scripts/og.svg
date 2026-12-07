@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#0d0f12"/>
+<g fill="none" stroke="#a8874a" stroke-opacity=".45" stroke-width="3"><polygon points="1197,330 1229,347 1226,372 1191,380 1185,401 1209,428 1198,450 1162,446 1149,463 1163,497 1144,514 1112,497 1094,509 1095,546 1072,556 1047,529 1026,534 1015,569 990,570 976,536 954,534 932,563 908,556 906,519 887,509 856,529 836,514 846,479 831,463 796,471 782,450 804,421 795,401 759,396 754,372 784,352 783,330 751,313 754,288 789,280 795,259 771,232 782,210 818,214 831,197 817,163 836,146 868,163 886,151 885,114 908,104 933,131 954,126 965,91 990,90 1004,124 1026,126 1048,97 1072,104 1074,141 1094,151 1124,131 1144,146 1134,181 1149,197 1184,189 1198,210 1176,239 1185,259 1221,264 1226,288 1196,308"/><circle cx="990" cy="330" r="63"/><polygon points="1303,70 1332,87 1327,113 1293,118 1283,136 1298,167 1280,186 1249,172 1231,182 1227,216 1202,221 1184,193 1162,192 1141,218 1116,209 1116,175 1099,163 1067,173 1051,153 1070,124 1062,105 1029,96 1027,70 1058,56 1062,35 1039,10 1051,-13 1085,-8 1099,-23 1094,-56 1116,-69 1142,-47 1162,-52 1176,-83 1202,-81 1211,-49 1231,-42 1259,-61 1280,-46 1271,-13 1283,4 1317,2 1327,27 1301,49"/></g>
+<circle cx="990" cy="330" r="26" fill="#b3261e"/>
+<rect width="1200" height="64" fill="#15181d"/>
+<text x="60" y="42" font-family="JetBrains Mono,Consolas,monospace" font-size="22" fill="#a8874a" letter-spacing="4">COGITATOR-7 · FORGE TERMINAL</text>
+<text x="60" y="230" font-family="JetBrains Mono,Consolas,monospace" font-size="30" fill="#a8874a">&gt; EZTEL.TECH :: MAGOS-PRIEST</text>
+<text x="60" y="275" font-family="JetBrains Mono,Consolas,monospace" font-size="30" fill="#e3705f">  // ONLINE</text>
+<text x="60" y="390" font-family="IM Fell English,Georgia,serif" font-size="84" fill="#e6dcc6">Ezekiel Baroja</text>
+<text x="60" y="450" font-family="JetBrains Mono,Consolas,monospace" font-size="26" fill="#aba491">BS Computer Science · De La Salle Lipa</text>
+<text x="60" y="490" font-family="JetBrains Mono,Consolas,monospace" font-size="26" fill="#aba491">IoT · security research · C++</text>
+<text x="60" y="580" font-family="JetBrains Mono,Consolas,monospace" font-size="20" fill="#a8874a">ezteltechmagepriest.github.io</text>
+<rect y="624" width="1200" height="6" fill="#b3261e"/>
+</svg>
