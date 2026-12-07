@@ -1,21 +1,21 @@
-<a href="https://eztelarchuserbtw71.github.io/EztelArchuserbtw71/">
-  <img src="./assets/banner.svg" alt="Eztel: learning data science, machine learning and system development" width="100%" />
-</a>
+<img src="./assets/banner.svg" alt="Eztel: learning data science, machine learning and system development" width="100%" />
 
 I'm **Eztel** (Ezekiel Emmanuel R. Baroja), a student who started out writing C++ and mobile apps and is now heading into **data science**, **machine learning** and **system development**.
 
-→ **[Open my interactive portfolio](https://eztelarchuserbtw71.github.io/EztelArchuserbtw71/)** (3D, built with Vite + React + Three.js)
+<img src="https://skillicons.dev/icons?i=cpp,ts,js,react" alt="C++, TypeScript, JavaScript, React Native" />
 
 ### Things I've built
 
 | Project | What it is | Stack |
 |---|---|---|
-| [Vitros](https://github.com/EztelArchuserbtw71/Vitros) | My latest C++ project | C++ |
-| [classes-and-objects](https://github.com/EztelArchuserbtw71/classes-and-objects) | Ezekiel Archives: a library book manager | C++ |
-| [-abstraction-and-encapsulation](https://github.com/EztelArchuserbtw71/-abstraction-and-encapsulation) | A banking system built on OOP abstraction and encapsulation | C++ |
-| [class-diagram-implementation](https://github.com/EztelArchuserbtw71/class-diagram-implementation) | A UML class diagram turned into working code | C++ |
-| [device-features-react-native](https://github.com/EztelArchuserbtw71/device-features-react-native) | A mobile app using native device features | React Native · TypeScript |
-| [midterm-project-react-native](https://github.com/EztelArchuserbtw71/midterm-project-react-native) | Midterm mobile app project | React Native |
+| [Vitros](https://github.com/EztelTechMagePriest/Vitros) | My latest C++ project | C++ |
+| [midterm-project-oop.](https://github.com/EztelTechMagePriest/midterm-project-oop.) | An inventory management system | C++ · OOP |
+| [-abstraction-and-encapsulation](https://github.com/EztelTechMagePriest/-abstraction-and-encapsulation) | A banking system built on OOP abstraction and encapsulation | C++ · OOP |
+| [classes-and-objects](https://github.com/EztelTechMagePriest/classes-and-objects) | Ezekiel Archives: a library book manager | C++ · OOP |
+| [class-diagram-implementation](https://github.com/EztelTechMagePriest/class-diagram-implementation) | A UML class diagram turned into working code | C++ |
+| [device-features-react-native](https://github.com/EztelTechMagePriest/device-features-react-native) | A mobile app using native device features | React Native · TypeScript |
+| [midterm-project-react-native](https://github.com/EztelTechMagePriest/midterm-project-react-native) | Midterm mobile app project | React Native · TypeScript |
+| [project-fix-gem](https://github.com/EztelTechMagePriest/project-fix-gem) | A JavaScript project | JavaScript |
 
 ### Where I'm headed
 
