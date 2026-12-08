@@ -56,7 +56,6 @@ reach     0969 179 2064
 | [class\-diagram\-implementation](https://github.com/EztelTechMagePriest/class-diagram-implementation) | — | C\+\+ | 0 | 2024-09-14 |
 | [classes\-and\-objects](https://github.com/EztelTechMagePriest/classes-and-objects) | a Ezekiel Archives Library Book Manager program using Cpp classes and Objects | — | 0 | 2024-08-31 |
 | [basics\-and\-fundamentals\-c](https://github.com/EztelTechMagePriest/basics-and-fundamentals-c) | A C\+\+ respotory for test subjects | — | 0 | 2024-08-27 |
-| [E\-portfolio](https://github.com/EztelTechMagePriest/E-portfolio) | — | — | 0 | 2024-08-24 |
 <!-- REPOS:END -->
 
 ### Contributions
