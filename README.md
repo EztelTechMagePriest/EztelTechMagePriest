@@ -1,11 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img alt="EZTEL.TECH :: MAGOS-PRIEST // ONLINE" src="./assets/header-dark.svg" width="100%">
+  <img alt="Ezekiel Baroja, EztelTechMagePriest. BS Computer Science, De La Salle Lipa." src="./assets/header-dark.svg" width="100%">
 </picture>
 
-**Eztel Tech.** Ezekiel Baroja, 4th-year BS Computer Science at De La Salle Lipa, Philippines.
-IoT elective track; independent security research. Writes mostly C++, plus webnovels off-shift.
+**EztelTechMagePriest** in the commit log. **Ezekiel Baroja** behind the keyboard.
+Computer Science student at De La Salle Lipa, graduating 2027. I build IoT devices, computer vision models, and the web and mobile apps around them.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
@@ -31,15 +31,15 @@ reach     0969 179 2064
 
 ### Portfolio
 
-<a href="https://ezteltechmagepriest.github.io/">
+<a href="https://baroja-ezekiel-portfolio.vercel.app/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/button-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/button-light.svg">
-  <img alt="Enter the forge: ezteltechmagepriest.github.io" src="./assets/button-dark.svg" width="440">
+  <img alt="View portfolio: baroja-ezekiel-portfolio.vercel.app" src="./assets/button-dark.svg" width="440">
 </picture>
 </a>
 
-<a href="https://ezteltechmagepriest.github.io/"><img src="./assets/site-preview.webp" alt="Portfolio hero: a 3D gear assembly that turns toward the cursor" width="100%"></a>
+<a href="https://baroja-ezekiel-portfolio.vercel.app/"><img src="./assets/site-preview.webp" alt="Portfolio home page: pixel-font name, intro, and a voxel brain where neurons are projects" width="100%"></a>
 
 ### Repositories
 
@@ -73,4 +73,4 @@ reach     0969 179 2064
   <img alt="" src="./assets/divider-dark.svg" width="100%">
 </picture>
 
-<p align="center"><sub>// end of transmission</sub></p>
+<p align="center"><sub>neurons = projects · <a href="https://baroja-ezekiel-portfolio.vercel.app/projects">see them all</a></sub></p>
