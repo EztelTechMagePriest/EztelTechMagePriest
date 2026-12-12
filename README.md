@@ -46,6 +46,7 @@ reach     0969 179 2064
 <!-- REPOS:START -->
 | Repository | What it is | Lang | ★ | Updated |
 |---|---|---|--:|---|
+| [Studium\-Bibliotheca\-Sapientia](https://github.com/EztelTechMagePriest/Studium-Bibliotheca-Sapientia) | — | TypeScript | 0 | 2026-12-12 |
 | [brgy\-reportage](https://github.com/EztelTechMagePriest/brgy-reportage) | — | JavaScript | 0 | 2026-12-07 |
 | [Vitros](https://github.com/EztelTechMagePriest/Vitros) | — | C\+\+ | 0 | 2026-12-06 |
 | [project\-fix\-gem](https://github.com/EztelTechMagePriest/project-fix-gem) | — | JavaScript | 0 | 2026-03-23 |
