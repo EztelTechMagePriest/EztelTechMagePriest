@@ -3,6 +3,8 @@ name: contribution snake
 on:
   schedule:
     - cron: "41 0 * * *" # daily, 00:41 UTC
+  push:
+    branches: [main] # output branch pushes use GITHUB_TOKEN, so no loop
   workflow_dispatch:
 
 permissions: {}

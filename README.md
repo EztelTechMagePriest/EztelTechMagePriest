@@ -46,6 +46,7 @@ reach     0969 179 2064
 <!-- REPOS:START -->
 | Repository | What it is | Lang | ★ | Updated |
 |---|---|---|--:|---|
+| [Studium\-Bibliotheca\-Sapientia](https://github.com/EztelTechMagePriest/Studium-Bibliotheca-Sapientia) | — | TypeScript | 0 | 2026-12-17 |
 | [brgy\-reportage](https://github.com/EztelTechMagePriest/brgy-reportage) | — | JavaScript | 0 | 2026-12-07 |
 | [Vitros](https://github.com/EztelTechMagePriest/Vitros) | — | C\+\+ | 0 | 2026-12-06 |
 | [project\-fix\-gem](https://github.com/EztelTechMagePriest/project-fix-gem) | — | JavaScript | 0 | 2026-03-23 |
@@ -56,7 +57,6 @@ reach     0969 179 2064
 | [class\-diagram\-implementation](https://github.com/EztelTechMagePriest/class-diagram-implementation) | — | C\+\+ | 0 | 2024-09-14 |
 | [classes\-and\-objects](https://github.com/EztelTechMagePriest/classes-and-objects) | a Ezekiel Archives Library Book Manager program using Cpp classes and Objects | — | 0 | 2024-08-31 |
 | [basics\-and\-fundamentals\-c](https://github.com/EztelTechMagePriest/basics-and-fundamentals-c) | A C\+\+ respotory for test subjects | — | 0 | 2024-08-27 |
-| [E\-portfolio](https://github.com/EztelTechMagePriest/E-portfolio) | — | — | 0 | 2024-08-24 |
 <!-- REPOS:END -->
 
 ### Contributions
