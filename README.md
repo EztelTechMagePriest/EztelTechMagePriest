@@ -46,6 +46,7 @@ reach     0969 179 2064
 <!-- REPOS:START -->
 | Repository | What it is | Lang | ★ | Updated |
 |---|---|---|--:|---|
+| [Tiwala](https://github.com/EztelTechMagePriest/Tiwala) | — | Python | 0 | 2026-12-21 |
 | [Gradforge](https://github.com/EztelTechMagePriest/Gradforge) | — | C\+\+ | 0 | 2026-12-19 |
 | [Studium\-Bibliotheca\-Sapientia](https://github.com/EztelTechMagePriest/Studium-Bibliotheca-Sapientia) | — | TypeScript | 0 | 2026-12-17 |
 | [brgy\-reportage](https://github.com/EztelTechMagePriest/brgy-reportage) | — | JavaScript | 0 | 2026-12-07 |
